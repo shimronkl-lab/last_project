@@ -1,0 +1,121 @@
+
+/* SECTION */
+.about-section {
+    width: 100%;
+    padding: 70px 20px;
+    background: #fdfaf6; /* soft luxury cream */
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+/* CONTAINER */
+.about-container {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+
+/* LAYOUT */
+.about-image {
+    flex: 1;
+}
+
+.sec-image {
+    flex: 1;
+}
+
+.sec-content {
+    flex: 2;
+}
+
+
+/* IMAGES */
+.about-image img {
+    width: 85%;
+    height: 500px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.04);
+}
+
+.sec-image img {
+    width: 100%;
+    height: 500px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+.sec-image img:hover {
+    transform: scale(1.04);
+}
+
+
+/* TEXT */
+.about-content {
+    flex: 1;
+}
+
+h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #2c2c2c;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #3a3a3a;
+    margin-bottom: 15px;
+    max-width: 600px;
+    text-align: justify;
+}
+
+
+/* FAQ ACCORDION */
+.aci {
+    background: linear-gradient(135deg, #f3e9dc, #e6dccb); /* leather tone */
+    color: #2c2c2c;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+
+/* CARD (VISION / MISSION) */
+.div1 {
+    border-radius: 12px;
+    padding: 15px;
+    background: linear-gradient(135deg, #dcd7d7, #e0dcd8); /* leather brown */
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease;
+}
+
+.div1:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

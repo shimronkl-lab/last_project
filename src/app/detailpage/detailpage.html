@@ -1,0 +1,35 @@
+<div class="div1">
+  <div class="container">
+    <div class="left">
+
+      <!-- Carousel (single image from API) -->
+      <div id="carouselExampleFade" class="carousel slide carousel-fade">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img [src]="product.image" class="d-block w-100" alt="product">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <!-- FIXED: title spelling -->
+      <h2>{{product.title}}</h2>
+
+      <!-- Removed unavailable fields -->
+      <h3 class="price">₹ {{product.price}}</h3>
+
+      <!-- Optional rating -->
+      <h5 class="rating" *ngIf="product.rate">
+        <span style="color:#FFC107; font-size: 25px;">★</span>
+        {{product.rate}}
+      </h5>
+
+      <!-- Description -->
+      <p class="desc">{{product.description}}</p>
+
+      <button class="btn">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
